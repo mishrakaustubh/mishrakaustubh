@@ -1,5 +1,8 @@
-## Hi, I am Kaustubh✌️
-# trying to do better.
+# Hi, I am Kaustubh ✌️
+
+CSE Student from Noida
+<br>
+Always open to interesting ideas.
 
 Always ready for learning and developing opportunities.
 
