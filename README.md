@@ -4,7 +4,6 @@ CSE Student from Noida
 <br>
 Always open to interesting ideas.
 
-Always ready for learning and developing opportunities.
 
 <!--
 **mishrakaustubh/mishrakaustubh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
