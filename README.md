@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi, I am Kaustubh✌️
+# trying to do better.
+
+Always ready for learning and developing opportunities.
 
 <!--
 **mishrakaustubh/mishrakaustubh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
